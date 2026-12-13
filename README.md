@@ -294,3 +294,7 @@ The project isn't finished until staff can run it without me, so I wrote a hando
 - **Google Forms:** digital intake form with input validation
 - **Google Gemini API:** `gemini-3.5-flash-lite` for drafting case notes
 - **Google Sheets:** intake log and human review queue
+
+## AI Use Disclosure
+
+- **Claude** was used to create this file.
